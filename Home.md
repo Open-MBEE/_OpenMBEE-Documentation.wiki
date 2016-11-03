@@ -1,1 +1,1 @@
-Welcome to the _OpenMBEE-Documentation wiki!
+Welcome to the OpenMBEE-Documentation wiki!
